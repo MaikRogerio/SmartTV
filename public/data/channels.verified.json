@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-06T20:32:25.678Z",
+ "generatedAt": "2026-12-07T08:13:59.146Z",
  "source": "https://iptv-org.github.io/iptv/index.m3u",
  "total": 658,
- "online": 300,
+ "online": 317,
  "coverage": {
   "US": {
    "checked": 60,
@@ -10,27 +10,27 @@
   },
   "GB": {
    "checked": 60,
-   "online": 12
+   "online": 13
   },
   "MX": {
    "checked": 60,
-   "online": 20
+   "online": 19
   },
   "RU": {
    "checked": 60,
-   "online": 14
+   "online": 37
   },
   "AR": {
    "checked": 60,
-   "online": 35
+   "online": 33
   },
   "ES": {
    "checked": 60,
-   "online": 33
+   "online": 32
   },
   "PT": {
    "checked": 60,
-   "online": 29
+   "online": 28
   },
   "IT": {
    "checked": 60,
@@ -38,11 +38,11 @@
   },
   "BR": {
    "checked": 60,
-   "online": 27
+   "online": 26
   },
   "RO": {
    "checked": 60,
-   "online": 30
+   "online": 29
   },
   "LT": {
    "checked": 19,
@@ -74,8 +74,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 3858,
-   "checkedAt": "2026-12-06T20:31:49.751Z"
+   "latencyMs": 2877,
+   "checkedAt": "2026-12-07T08:13:07.316Z"
   },
   {
    "id": "12lgrp",
@@ -90,8 +90,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 942,
-   "checkedAt": "2026-12-06T20:31:45.011Z"
+   "latencyMs": 3050,
+   "checkedAt": "2026-12-07T08:13:03.382Z"
   },
   {
    "id": "1vqsqez",
@@ -106,8 +106,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 673,
-   "checkedAt": "2026-12-06T20:31:46.241Z"
+   "latencyMs": 1189,
+   "checkedAt": "2026-12-07T08:13:05.301Z"
   },
   {
    "id": "fudr12",
@@ -124,25 +124,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 612,
-   "checkedAt": "2026-12-06T20:31:45.202Z"
-  },
-  {
-   "id": "1hmu01d",
-   "tvgId": "24Horas.es@SD",
-   "name": "24 Horas (Spain)",
-   "logo": "https://i.ibb.co/21sXZ3GT/24h.png",
-   "url": "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8",
-   "country": "ES",
-   "countryName": "Spain",
-   "categories": [
-    "News",
-    "Public"
-   ],
-   "flags": [],
-   "requiresHeaders": false,
-   "latencyMs": 337,
-   "checkedAt": "2026-12-06T20:31:45.129Z"
+   "latencyMs": 1458,
+   "checkedAt": "2026-12-07T08:13:02.856Z"
   },
   {
    "id": "1n26c7m",
@@ -158,8 +141,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1231,
-   "checkedAt": "2026-12-06T20:31:46.024Z"
+   "latencyMs": 1795,
+   "checkedAt": "2026-12-07T08:13:04.092Z"
   },
   {
    "id": "11193pl",
@@ -174,8 +157,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 287,
-   "checkedAt": "2026-12-06T20:31:45.090Z"
+   "latencyMs": 1607,
+   "checkedAt": "2026-12-07T08:13:03.909Z"
   },
   {
    "id": "1gw0v18",
@@ -190,8 +173,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 789,
-   "checkedAt": "2026-12-06T20:31:45.568Z"
+   "latencyMs": 2477,
+   "checkedAt": "2026-12-07T08:13:04.462Z"
   },
   {
    "id": "vs09m7",
@@ -206,8 +189,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 639,
-   "checkedAt": "2026-12-06T20:31:45.565Z"
+   "latencyMs": 2165,
+   "checkedAt": "2026-12-07T08:13:04.484Z"
   },
   {
    "id": "sdos9g",
@@ -222,8 +205,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 969,
-   "checkedAt": "2026-12-06T20:31:45.943Z"
+   "latencyMs": 2286,
+   "checkedAt": "2026-12-07T08:13:04.694Z"
   },
   {
    "id": "1f7dbox",
@@ -238,8 +221,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1025,
-   "checkedAt": "2026-12-06T20:31:46.036Z"
+   "latencyMs": 2172,
+   "checkedAt": "2026-12-07T08:13:04.695Z"
   },
   {
    "id": "1a53rze",
@@ -254,8 +237,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 798,
-   "checkedAt": "2026-12-06T20:31:45.893Z"
+   "latencyMs": 2211,
+   "checkedAt": "2026-12-07T08:13:04.831Z"
   },
   {
    "id": "1g3u2hl",
@@ -270,8 +253,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 865,
-   "checkedAt": "2026-12-06T20:31:45.967Z"
+   "latencyMs": 2083,
+   "checkedAt": "2026-12-07T08:13:04.939Z"
   },
   {
    "id": "pwrjxw",
@@ -286,8 +269,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 823,
-   "checkedAt": "2026-12-06T20:31:45.945Z"
+   "latencyMs": 2487,
+   "checkedAt": "2026-12-07T08:13:05.447Z"
   },
   {
    "id": "3qmux9",
@@ -301,8 +284,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 771,
-   "checkedAt": "2026-12-06T20:31:45.973Z"
+   "latencyMs": 2650,
+   "checkedAt": "2026-12-07T08:13:05.942Z"
   },
   {
    "id": "15blzlh",
@@ -317,8 +300,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 819,
-   "checkedAt": "2026-12-06T20:31:46.161Z"
+   "latencyMs": 2406,
+   "checkedAt": "2026-12-07T08:13:05.732Z"
   },
   {
    "id": "7gr1iu",
@@ -333,8 +316,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1087,
-   "checkedAt": "2026-12-06T20:31:46.725Z"
+   "latencyMs": 2561,
+   "checkedAt": "2026-12-07T08:13:06.869Z"
   },
   {
    "id": "1fjgvcg",
@@ -349,8 +332,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1751,
-   "checkedAt": "2026-12-06T20:31:47.468Z"
+   "latencyMs": 4872,
+   "checkedAt": "2026-12-07T08:13:09.197Z"
   },
   {
    "id": "riig0l",
@@ -365,8 +348,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 313,
-   "checkedAt": "2026-12-06T20:31:44.384Z"
+   "latencyMs": 1580,
+   "checkedAt": "2026-12-07T08:13:01.915Z"
   },
   {
    "id": "1n8spyf",
@@ -381,8 +364,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 323,
-   "checkedAt": "2026-12-06T20:31:44.394Z"
+   "latencyMs": 432,
+   "checkedAt": "2026-12-07T08:13:00.768Z"
   },
   {
    "id": "1yc7q0z",
@@ -397,8 +380,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 321,
-   "checkedAt": "2026-12-06T20:31:44.393Z"
+   "latencyMs": 441,
+   "checkedAt": "2026-12-07T08:13:00.779Z"
   },
   {
    "id": "ajs3ur",
@@ -415,8 +398,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 730,
-   "checkedAt": "2026-12-06T20:31:44.803Z"
+   "latencyMs": 498,
+   "checkedAt": "2026-12-07T08:13:00.835Z"
   },
   {
    "id": "gs6s9e",
@@ -432,8 +415,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 327,
-   "checkedAt": "2026-12-06T20:31:44.400Z"
+   "latencyMs": 498,
+   "checkedAt": "2026-12-07T08:13:00.836Z"
   },
   {
    "id": "19rt3m7",
@@ -448,8 +431,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 323,
-   "checkedAt": "2026-12-06T20:31:44.397Z"
+   "latencyMs": 525,
+   "checkedAt": "2026-12-07T08:13:00.864Z"
   },
   {
    "id": "by8nyt",
@@ -464,8 +447,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1563,
-   "checkedAt": "2026-12-06T20:31:45.638Z"
+   "latencyMs": 2718,
+   "checkedAt": "2026-12-07T08:13:03.057Z"
   },
   {
    "id": "9hx4k6",
@@ -481,8 +464,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1336,
-   "checkedAt": "2026-12-06T20:31:45.411Z"
+   "latencyMs": 1645,
+   "checkedAt": "2026-12-07T08:13:01.985Z"
   },
   {
    "id": "j95usy",
@@ -500,8 +483,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 2008,
-   "checkedAt": "2026-12-06T20:31:46.086Z"
+   "latencyMs": 3965,
+   "checkedAt": "2026-12-07T08:13:04.308Z"
   },
   {
    "id": "1kh2bmx",
@@ -517,8 +500,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 567,
-   "checkedAt": "2026-12-06T20:31:44.645Z"
+   "latencyMs": 803,
+   "checkedAt": "2026-12-07T08:13:01.146Z"
   },
   {
    "id": "552vfm",
@@ -535,8 +518,8 @@
     "Geo-blocked"
    ],
    "requiresHeaders": false,
-   "latencyMs": 869,
-   "checkedAt": "2026-12-06T20:31:44.948Z"
+   "latencyMs": 1975,
+   "checkedAt": "2026-12-07T08:13:02.319Z"
   },
   {
    "id": "1oyyor7",
@@ -551,8 +534,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 374,
-   "checkedAt": "2026-12-06T20:31:45.717Z"
+   "latencyMs": 3181,
+   "checkedAt": "2026-12-07T08:13:06.541Z"
   },
   {
    "id": "15768pd",
@@ -567,8 +550,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 901,
-   "checkedAt": "2026-12-06T20:31:46.305Z"
+   "latencyMs": 1037,
+   "checkedAt": "2026-12-07T08:13:04.419Z"
   },
   {
    "id": "1o67as2",
@@ -583,8 +566,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1042,
-   "checkedAt": "2026-12-06T20:31:45.122Z"
+   "latencyMs": 3254,
+   "checkedAt": "2026-12-07T08:13:03.599Z"
   },
   {
    "id": "5ppiep",
@@ -600,8 +583,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 612,
-   "checkedAt": "2026-12-06T20:31:46.023Z"
+   "latencyMs": 1010,
+   "checkedAt": "2026-12-07T08:13:04.439Z"
   },
   {
    "id": "g14r",
@@ -616,8 +599,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 509,
-   "checkedAt": "2026-12-06T20:31:44.590Z"
+   "latencyMs": 1114,
+   "checkedAt": "2026-12-07T08:13:01.460Z"
   },
   {
    "id": "8smtqg",
@@ -631,8 +614,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 505,
-   "checkedAt": "2026-12-06T20:31:44.586Z"
+   "latencyMs": 1052,
+   "checkedAt": "2026-12-07T08:13:01.398Z"
   },
   {
    "id": "2z1dmp",
@@ -647,8 +630,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 892,
-   "checkedAt": "2026-12-06T20:31:44.974Z"
+   "latencyMs": 1582,
+   "checkedAt": "2026-12-07T08:13:01.929Z"
   },
   {
    "id": "1rh2mbj",
@@ -663,8 +646,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1702,
-   "checkedAt": "2026-12-06T20:31:45.785Z"
+   "latencyMs": 2944,
+   "checkedAt": "2026-12-07T08:13:03.292Z"
   },
   {
    "id": "150uzvr",
@@ -679,8 +662,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 732,
-   "checkedAt": "2026-12-06T20:31:46.143Z"
+   "latencyMs": 1339,
+   "checkedAt": "2026-12-07T08:13:04.938Z"
   },
   {
    "id": "1qod7km",
@@ -695,8 +678,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1362,
-   "checkedAt": "2026-12-06T20:31:46.778Z"
+   "latencyMs": 1711,
+   "checkedAt": "2026-12-07T08:13:05.420Z"
   },
   {
    "id": "1efouua",
@@ -711,8 +694,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1260,
-   "checkedAt": "2026-12-06T20:31:45.343Z"
+   "latencyMs": 2547,
+   "checkedAt": "2026-12-07T08:13:02.895Z"
   },
   {
    "id": "1flwxab",
@@ -727,8 +710,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1258,
-   "checkedAt": "2026-12-06T20:31:45.342Z"
+   "latencyMs": 2611,
+   "checkedAt": "2026-12-07T08:13:02.960Z"
   },
   {
    "id": "1you4x3",
@@ -743,8 +726,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 711,
-   "checkedAt": "2026-12-06T20:31:45.095Z"
+   "latencyMs": 1713,
+   "checkedAt": "2026-12-07T08:13:02.408Z"
   },
   {
    "id": "nxevc9",
@@ -759,8 +742,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 705,
-   "checkedAt": "2026-12-06T20:31:45.096Z"
+   "latencyMs": 1639,
+   "checkedAt": "2026-12-07T08:13:02.407Z"
   },
   {
    "id": "19asq3w",
@@ -775,8 +758,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 702,
-   "checkedAt": "2026-12-06T20:31:45.095Z"
+   "latencyMs": 1744,
+   "checkedAt": "2026-12-07T08:13:02.523Z"
   },
   {
    "id": "83xjwi",
@@ -791,8 +774,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 708,
-   "checkedAt": "2026-12-06T20:31:45.102Z"
+   "latencyMs": 1785,
+   "checkedAt": "2026-12-07T08:13:02.620Z"
   },
   {
    "id": "x7qx1n",
@@ -807,8 +790,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 879,
-   "checkedAt": "2026-12-06T20:31:46.327Z"
+   "latencyMs": 1567,
+   "checkedAt": "2026-12-07T08:13:05.300Z"
   },
   {
    "id": "vt5mgc",
@@ -825,8 +808,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 966,
-   "checkedAt": "2026-12-06T20:31:46.416Z"
+   "latencyMs": 2868,
+   "checkedAt": "2026-12-07T08:13:06.727Z"
   },
   {
    "id": "clt9o",
@@ -841,8 +824,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 526,
-   "checkedAt": "2026-12-06T20:31:44.926Z"
+   "latencyMs": 1685,
+   "checkedAt": "2026-12-07T08:13:02.550Z"
   },
   {
    "id": "qnya1w",
@@ -857,8 +840,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1137,
-   "checkedAt": "2026-12-06T20:31:46.598Z"
+   "latencyMs": 2366,
+   "checkedAt": "2026-12-07T08:13:06.275Z"
   },
   {
    "id": "wmk1kr",
@@ -873,8 +856,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1099,
-   "checkedAt": "2026-12-06T20:31:46.582Z"
+   "latencyMs": 1380,
+   "checkedAt": "2026-12-07T08:13:05.472Z"
   },
   {
    "id": "1y6asry",
@@ -889,8 +872,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1013,
-   "checkedAt": "2026-12-06T20:31:46.578Z"
+   "latencyMs": 987,
+   "checkedAt": "2026-12-07T08:13:05.083Z"
   },
   {
    "id": "19n2gua",
@@ -905,8 +888,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 732,
-   "checkedAt": "2026-12-06T20:31:46.699Z"
+   "latencyMs": 2321,
+   "checkedAt": "2026-12-07T08:13:07.015Z"
   },
   {
    "id": "1f8g5gs",
@@ -922,8 +905,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 622,
-   "checkedAt": "2026-12-06T20:31:46.595Z"
+   "latencyMs": 1611,
+   "checkedAt": "2026-12-07T08:13:06.306Z"
   },
   {
    "id": "1c805sn",
@@ -938,8 +921,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 978,
-   "checkedAt": "2026-12-06T20:31:46.921Z"
+   "latencyMs": 2732,
+   "checkedAt": "2026-12-07T08:13:07.194Z"
   },
   {
    "id": "nqw0rz",
@@ -954,8 +937,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1663,
-   "checkedAt": "2026-12-06T20:31:47.608Z"
+   "latencyMs": 3020,
+   "checkedAt": "2026-12-07T08:13:07.504Z"
   },
   {
    "id": "4q6puf",
@@ -970,8 +953,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1436,
-   "checkedAt": "2026-12-06T20:31:47.460Z"
+   "latencyMs": 2029,
+   "checkedAt": "2026-12-07T08:13:06.967Z"
   },
   {
    "id": "1xhinkm",
@@ -986,8 +969,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 230,
-   "checkedAt": "2026-12-06T20:31:46.266Z"
+   "latencyMs": 2005,
+   "checkedAt": "2026-12-07T08:13:06.944Z"
   },
   {
    "id": "1cwd58s",
@@ -1002,8 +985,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 182,
-   "checkedAt": "2026-12-06T20:31:46.268Z"
+   "latencyMs": 1323,
+   "checkedAt": "2026-12-07T08:13:06.406Z"
   },
   {
    "id": "1amq125",
@@ -1018,8 +1001,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 185,
-   "checkedAt": "2026-12-06T20:31:46.328Z"
+   "latencyMs": 1160,
+   "checkedAt": "2026-12-07T08:13:06.460Z"
   },
   {
    "id": "123jikb",
@@ -1034,8 +1017,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 179,
-   "checkedAt": "2026-12-06T20:31:46.340Z"
+   "latencyMs": 1301,
+   "checkedAt": "2026-12-07T08:13:06.602Z"
   },
   {
    "id": "b7eqoc",
@@ -1050,8 +1033,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 193,
-   "checkedAt": "2026-12-06T20:31:46.434Z"
+   "latencyMs": 2082,
+   "checkedAt": "2026-12-07T08:13:07.502Z"
   },
   {
    "id": "gg2zk7",
@@ -1066,8 +1049,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1092,
-   "checkedAt": "2026-12-06T20:31:47.358Z"
+   "latencyMs": 4045,
+   "checkedAt": "2026-12-07T08:13:09.492Z"
   },
   {
    "id": "4cd3g6",
@@ -1082,8 +1065,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 159,
-   "checkedAt": "2026-12-06T20:31:46.427Z"
+   "latencyMs": 1387,
+   "checkedAt": "2026-12-07T08:13:06.859Z"
   },
   {
    "id": "h570of",
@@ -1098,8 +1081,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 171,
-   "checkedAt": "2026-12-06T20:31:46.446Z"
+   "latencyMs": 3061,
+   "checkedAt": "2026-12-07T08:13:08.793Z"
   },
   {
    "id": "1gwszwt",
@@ -1114,8 +1097,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 116,
-   "checkedAt": "2026-12-06T20:31:46.443Z"
+   "latencyMs": 903,
+   "checkedAt": "2026-12-07T08:13:07.011Z"
   },
   {
    "id": "spyhz4",
@@ -1130,8 +1113,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 177,
-   "checkedAt": "2026-12-06T20:31:46.505Z"
+   "latencyMs": 985,
+   "checkedAt": "2026-12-07T08:13:07.260Z"
   },
   {
    "id": "mlqz1n",
@@ -1146,8 +1129,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 170,
-   "checkedAt": "2026-12-06T20:31:46.510Z"
+   "latencyMs": 1016,
+   "checkedAt": "2026-12-07T08:13:07.323Z"
   },
   {
    "id": "14wlbp4",
@@ -1164,8 +1147,8 @@
     "Geo-blocked"
    ],
    "requiresHeaders": false,
-   "latencyMs": 162,
-   "checkedAt": "2026-12-06T20:31:46.578Z"
+   "latencyMs": 1937,
+   "checkedAt": "2026-12-07T08:13:08.343Z"
   },
   {
    "id": "17qv8f8",
@@ -1180,8 +1163,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 146,
-   "checkedAt": "2026-12-06T20:31:46.580Z"
+   "latencyMs": 1145,
+   "checkedAt": "2026-12-07T08:13:07.686Z"
   },
   {
    "id": "ik6tbn",
@@ -1196,8 +1179,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 114,
-   "checkedAt": "2026-12-06T20:31:46.557Z"
+   "latencyMs": 1894,
+   "checkedAt": "2026-12-07T08:13:08.496Z"
   },
   {
    "id": "jbf6cx",
@@ -1212,8 +1195,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 141,
-   "checkedAt": "2026-12-06T20:31:46.587Z"
+   "latencyMs": 1864,
+   "checkedAt": "2026-12-07T08:13:08.591Z"
   },
   {
    "id": "e1z3o5",
@@ -1230,8 +1213,8 @@
     "Geo-blocked"
    ],
    "requiresHeaders": false,
-   "latencyMs": 569,
-   "checkedAt": "2026-12-06T20:31:47.016Z"
+   "latencyMs": 1821,
+   "checkedAt": "2026-12-07T08:13:08.680Z"
   },
   {
    "id": "1970476",
@@ -1246,8 +1229,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 146,
-   "checkedAt": "2026-12-06T20:31:46.608Z"
+   "latencyMs": 1684,
+   "checkedAt": "2026-12-07T08:13:08.553Z"
   },
   {
    "id": "1v4e5mw",
@@ -1264,8 +1247,8 @@
     "Geo-blocked"
    ],
    "requiresHeaders": false,
-   "latencyMs": 525,
-   "checkedAt": "2026-12-06T20:31:47.030Z"
+   "latencyMs": 1816,
+   "checkedAt": "2026-12-07T08:13:08.731Z"
   },
   {
    "id": "12wnxf4",
@@ -1280,8 +1263,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 488,
-   "checkedAt": "2026-12-06T20:31:46.998Z"
+   "latencyMs": 2930,
+   "checkedAt": "2026-12-07T08:13:09.874Z"
   },
   {
    "id": "1wvykp3",
@@ -1296,8 +1279,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1004,
-   "checkedAt": "2026-12-06T20:31:47.561Z"
+   "latencyMs": 3110,
+   "checkedAt": "2026-12-07T08:13:10.077Z"
   },
   {
    "id": "4jjbdu",
@@ -1312,8 +1295,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 394,
-   "checkedAt": "2026-12-06T20:31:46.972Z"
+   "latencyMs": 1722,
+   "checkedAt": "2026-12-07T08:13:08.733Z"
   },
   {
    "id": "tuatnn",
@@ -1328,8 +1311,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 367,
-   "checkedAt": "2026-12-06T20:31:46.945Z"
+   "latencyMs": 1483,
+   "checkedAt": "2026-12-07T08:13:08.498Z"
   },
   {
    "id": "tjbla8",
@@ -1344,8 +1327,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1152,
-   "checkedAt": "2026-12-06T20:31:47.732Z"
+   "latencyMs": 2405,
+   "checkedAt": "2026-12-07T08:13:09.599Z"
   },
   {
    "id": "q2euc3",
@@ -1360,8 +1343,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1661,
-   "checkedAt": "2026-12-06T20:31:48.243Z"
+   "latencyMs": 2107,
+   "checkedAt": "2026-12-07T08:13:09.365Z"
   },
   {
    "id": "pd3657",
@@ -1376,24 +1359,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1052,
-   "checkedAt": "2026-12-06T20:31:47.639Z"
-  },
-  {
-   "id": "1c00mem",
-   "tvgId": "ADBTV.pt@SD",
-   "name": "ADB TV",
-   "logo": "https://i.ibb.co/HGfTJwt/ADBTV.jpg",
-   "url": "https://live-tv.waytv.pt/adbtv/adbtv/playlist.m3u8",
-   "country": "PT",
-   "countryName": "Portugal",
-   "categories": [
-    "Religious"
-   ],
-   "flags": [],
-   "requiresHeaders": false,
-   "latencyMs": 916,
-   "checkedAt": "2026-12-06T20:31:47.514Z"
+   "latencyMs": 985,
+   "checkedAt": "2026-12-07T08:13:08.245Z"
   },
   {
    "id": "11f2h4d",
@@ -1408,8 +1375,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 2347,
-   "checkedAt": "2026-12-06T20:31:48.955Z"
+   "latencyMs": 5578,
+   "checkedAt": "2026-12-07T08:13:12.933Z"
   },
   {
    "id": "16lsutm",
@@ -1424,8 +1391,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1029,
-   "checkedAt": "2026-12-06T20:31:47.728Z"
+   "latencyMs": 2132,
+   "checkedAt": "2026-12-07T08:13:09.634Z"
   },
   {
    "id": "hn8yjg",
@@ -1440,8 +1407,24 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 838,
-   "checkedAt": "2026-12-06T20:31:47.616Z"
+   "latencyMs": 2435,
+   "checkedAt": "2026-12-07T08:13:10.121Z"
+  },
+  {
+   "id": "13l6zyp",
+   "tvgId": "AfortunadasTV.es@SD",
+   "name": "Afortunadas TV",
+   "logo": "https://i.imgur.com/geVZYUA.png",
+   "url": "https://cloudvideo.servers10.com:8081/8108/index.m3u8",
+   "country": "ES",
+   "countryName": "Spain",
+   "categories": [
+    "General"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 1050,
+   "checkedAt": "2026-12-07T08:13:09.393Z"
   },
   {
    "id": "1425yhy",
@@ -1456,8 +1439,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 578,
-   "checkedAt": "2026-12-06T20:31:47.523Z"
+   "latencyMs": 1115,
+   "checkedAt": "2026-12-07T08:13:09.611Z"
   },
   {
    "id": "h7su4g",
@@ -1474,8 +1457,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 2061,
-   "checkedAt": "2026-12-06T20:31:49.033Z"
+   "latencyMs": 4041,
+   "checkedAt": "2026-12-07T08:13:12.539Z"
   },
   {
    "id": "16ik3sh",
@@ -1490,8 +1473,24 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 2149,
-   "checkedAt": "2026-12-06T20:31:49.147Z"
+   "latencyMs": 3259,
+   "checkedAt": "2026-12-07T08:13:11.812Z"
+  },
+  {
+   "id": "1359k4c",
+   "tvgId": "AhoraTV.es@SD",
+   "name": "Ahora TV (Spain)",
+   "logo": "https://i.imgur.com/pJjzVb2.png",
+   "url": "https://tv.mediacp.eu/hls/ahoratv/ahoratv.m3u8",
+   "country": "ES",
+   "countryName": "Spain",
+   "categories": [
+    "General"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 3079,
+   "checkedAt": "2026-12-07T08:13:11.670Z"
   },
   {
    "id": "szxtyv",
@@ -1506,8 +1505,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 559,
-   "checkedAt": "2026-12-06T20:31:47.575Z"
+   "latencyMs": 1112,
+   "checkedAt": "2026-12-07T08:13:09.792Z"
   },
   {
    "id": "el8e4f",
@@ -1524,8 +1523,8 @@
     "Geo-blocked"
    ],
    "requiresHeaders": false,
-   "latencyMs": 721,
-   "checkedAt": "2026-12-06T20:31:47.751Z"
+   "latencyMs": 1133,
+   "checkedAt": "2026-12-07T08:13:09.864Z"
   },
   {
    "id": "2uv208",
@@ -1542,8 +1541,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 1739,
-   "checkedAt": "2026-12-06T20:31:48.984Z"
+   "latencyMs": 3841,
+   "checkedAt": "2026-12-07T08:13:12.574Z"
   },
   {
    "id": "c7100l",
@@ -1558,8 +1557,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 19,
-   "checkedAt": "2026-12-06T20:31:47.487Z"
+   "latencyMs": 933,
+   "checkedAt": "2026-12-07T08:13:10.298Z"
   },
   {
    "id": "12xiicz",
@@ -1574,8 +1573,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1822,
-   "checkedAt": "2026-12-06T20:31:49.309Z"
+   "latencyMs": 2006,
+   "checkedAt": "2026-12-07T08:13:11.399Z"
   },
   {
    "id": "pwfv4g",
@@ -1590,8 +1589,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1689,
-   "checkedAt": "2026-12-06T20:31:49.203Z"
+   "latencyMs": 3890,
+   "checkedAt": "2026-12-07T08:13:13.382Z"
   },
   {
    "id": "7cywtv",
@@ -1608,8 +1607,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 1696,
-   "checkedAt": "2026-12-06T20:31:49.219Z"
+   "latencyMs": 3892,
+   "checkedAt": "2026-12-07T08:13:13.470Z"
   },
   {
    "id": "1bwewxz",
@@ -1624,8 +1623,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1972,
-   "checkedAt": "2026-12-06T20:31:49.533Z"
+   "latencyMs": 4277,
+   "checkedAt": "2026-12-07T08:13:13.876Z"
   },
   {
    "id": "gmgd7b",
@@ -1647,8 +1646,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 1949,
-   "checkedAt": "2026-12-06T20:31:49.565Z"
+   "latencyMs": 4062,
+   "checkedAt": "2026-12-07T08:13:13.854Z"
   },
   {
    "id": "1l0y4do",
@@ -1663,8 +1662,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1418,
-   "checkedAt": "2026-12-06T20:31:49.057Z"
+   "latencyMs": 2762,
+   "checkedAt": "2026-12-07T08:13:12.626Z"
   },
   {
    "id": "1efdbyx",
@@ -1679,8 +1678,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1716,
-   "checkedAt": "2026-12-06T20:31:49.367Z"
+   "latencyMs": 2996,
+   "checkedAt": "2026-12-07T08:13:12.870Z"
   },
   {
    "id": "1fdqlfj",
@@ -1697,8 +1696,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 1223,
-   "checkedAt": "2026-12-06T20:31:48.955Z"
+   "latencyMs": 2549,
+   "checkedAt": "2026-12-07T08:13:12.670Z"
   },
   {
    "id": "1igr7cn",
@@ -1715,8 +1714,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 2652,
-   "checkedAt": "2026-12-06T20:31:50.403Z"
+   "latencyMs": 3761,
+   "checkedAt": "2026-12-07T08:13:13.926Z"
   },
   {
    "id": "12gl9jw",
@@ -1731,8 +1730,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 675,
-   "checkedAt": "2026-12-06T20:31:49.686Z"
+   "latencyMs": 1529,
+   "checkedAt": "2026-12-07T08:13:14.103Z"
   },
   {
    "id": "li3kti",
@@ -1747,8 +1746,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 711,
-   "checkedAt": "2026-12-06T20:31:49.744Z"
+   "latencyMs": 265,
+   "checkedAt": "2026-12-07T08:13:12.891Z"
   },
   {
    "id": "nkss61",
@@ -1763,8 +1762,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 607,
-   "checkedAt": "2026-12-06T20:31:49.664Z"
+   "latencyMs": 1469,
+   "checkedAt": "2026-12-07T08:13:14.139Z"
   },
   {
    "id": "1tlpf1m",
@@ -1779,8 +1778,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 318,
-   "checkedAt": "2026-12-06T20:31:49.465Z"
+   "latencyMs": 1025,
+   "checkedAt": "2026-12-07T08:13:13.895Z"
   },
   {
    "id": "1i5mjwt",
@@ -1795,8 +1794,440 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 545,
-   "checkedAt": "2026-12-06T20:31:49.748Z"
+   "latencyMs": 1162,
+   "checkedAt": "2026-12-07T08:13:14.095Z"
+  },
+  {
+   "id": "1wv9p4t",
+   "tvgId": "ANTENNA2000sMovies.ru@HD",
+   "name": "ANTENNA 2000s Movies",
+   "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/2000s/picon.png",
+   "url": "https://live.antenna-tv.com/2000s/index.m3u8",
+   "country": "RU",
+   "countryName": "Russia",
+   "categories": [
+    "Movies"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 1433,
+   "checkedAt": "2026-12-07T08:13:14.785Z"
+  },
+  {
+   "id": "rpuwqq",
+   "tvgId": "ANTENNA70sMovies.ru@HD",
+   "name": "ANTENNA 70s Movies",
+   "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/70s/picon.png",
+   "url": "https://live.antenna-tv.com/70s/index.m3u8",
+   "country": "RU",
+   "countryName": "Russia",
+   "categories": [
+    "Classic"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 2292,
+   "checkedAt": "2026-12-07T08:13:15.256Z"
+  },
+  {
+   "id": "185p61v",
+   "tvgId": "ANTENNA80sMovies.ru@HD",
+   "name": "ANTENNA 80s Movies",
+   "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/80s/picon.png",
+   "url": "https://live.antenna-tv.com/80s/index.m3u8",
+   "country": "RU",
+   "countryName": "Russia",
+   "categories": [
+    "Classic"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 2853,
+   "checkedAt": "2026-12-07T08:13:15.913Z"
+  },
+  {
+   "id": "aqx0v4",
+   "tvgId": "ANTENNAActionComedy.ru@HD",
+   "name": "ANTENNA Action Comedy",
+   "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-boeviki/picon.png",
+   "url": "https://live.antenna-tv.com/komedii-boeviki/index.m3u8",
+   "country": "RU",
+   "countryName": "Russia",
+   "categories": [
+    "Comedy"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 4109,
+   "checkedAt": "2026-12-07T08:13:17.491Z"
+  },
+  {
+   "id": "1bz1za1",
+   "tvgId": "ANTENNAAdventure.ru@HD",
+   "name": "ANTENNA Adventure",
+   "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/priklyucheniya/picon.png",
+   "url": "https://live.antenna-tv.com/priklyucheniya/index.m3u8",
+   "country": "RU",
+   "countryName": "Russia",
+   "categories": [
+    "Movies"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 1192,
+   "checkedAt": "2026-12-07T08:13:14.662Z"
+  },
+  {
+   "id": "1ckfibo",
+   "tvgId": "ANTENNAAmoral.ru@HD",
+   "name": "ANTENNA Amoral",
+   "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/amoral/picon.png",
+   "url": "https://live.antenna-tv.com/amoral/index.m3u8",
+   "country": "RU",
+   "countryName": "Russia",
+   "categories": [
+    "Movies"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 1671,
+   "checkedAt": "2026-12-07T08:13:15.343Z"
+  },
+  {
+   "id": "d0h2vm",
+   "tvgId": "ANTENNAAnime.ru@HD",
+   "name": "ANTENNA Anime",
+   "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/anime/picon.png",
+   "url": "https://live.antenna-tv.com/anime/index.m3u8",
+   "country": "RU",
+   "countryName": "Russia",
+   "categories": [
+    "Animation"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 3987,
+   "checkedAt": "2026-12-07T08:13:17.767Z"
+  },
+  {
+   "id": "clgcwb",
+   "tvgId": "ANTENNACartoons.ru@HD",
+   "name": "ANTENNA Cartoons",
+   "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/multfilmy/picon.png",
+   "url": "https://live.antenna-tv.com/multfilmy/index.m3u8",
+   "country": "RU",
+   "countryName": "Russia",
+   "categories": [
+    "Animation"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 1715,
+   "checkedAt": "2026-12-07T08:13:15.569Z"
+  },
+  {
+   "id": "8kn3nu",
+   "tvgId": "ANTENNAChinaHongKong.ru@HD",
+   "name": "ANTENNA China & Hong Kong",
+   "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kitay/picon.png",
+   "url": "https://live.antenna-tv.com/kitay/index.m3u8",
+   "country": "RU",
+   "countryName": "Russia",
+   "categories": [
+    "Movies"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 4503,
+   "checkedAt": "2026-12-07T08:13:18.379Z"
+  },
+  {
+   "id": "1hr86ne",
+   "tvgId": "ANTENNAComedy.ru@HD",
+   "name": "ANTENNA Comedy",
+   "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii/picon.png",
+   "url": "https://live.antenna-tv.com/komedii/index.m3u8",
+   "country": "RU",
+   "countryName": "Russia",
+   "categories": [
+    "Comedy"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 7626,
+   "checkedAt": "2026-12-07T08:13:21.521Z"
+  },
+  {
+   "id": "1dx18vo",
+   "tvgId": "ANTENNACrime.ru@HD",
+   "name": "ANTENNA Crime",
+   "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kriminal-film/picon.png",
+   "url": "https://live.antenna-tv.com/kriminal-film/index.m3u8",
+   "country": "RU",
+   "countryName": "Russia",
+   "categories": [
+    "Movies"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 584,
+   "checkedAt": "2026-12-07T08:13:14.501Z"
+  },
+  {
+   "id": "9fimg1",
+   "tvgId": "ANTENNADetective.ru@HD",
+   "name": "ANTENNA Detective",
+   "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detektivy/picon.png",
+   "url": "https://live.antenna-tv.com/detektivy/index.m3u8",
+   "country": "RU",
+   "countryName": "Russia",
+   "categories": [
+    "Movies"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 5203,
+   "checkedAt": "2026-12-07T08:13:19.129Z"
+  },
+  {
+   "id": "1ubm4hc",
+   "tvgId": "ANTENNADisasterMovies.ru@HD",
+   "name": "ANTENNA Disaster Movies",
+   "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/katastrofy/picon.png",
+   "url": "https://live.antenna-tv.com/katastrofy/index.m3u8",
+   "country": "RU",
+   "countryName": "Russia",
+   "categories": [
+    "Movies"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 2312,
+   "checkedAt": "2026-12-07T08:13:16.301Z"
+  },
+  {
+   "id": "4xuri7",
+   "tvgId": "ANTENNAEpicsLegends.ru@HD",
+   "name": "ANTENNA Epics & Legends",
+   "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/epos/picon.png",
+   "url": "https://live.antenna-tv.com/epos/index.m3u8",
+   "country": "RU",
+   "countryName": "Russia",
+   "categories": [
+    "Movies"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 3314,
+   "checkedAt": "2026-12-07T08:13:25.718Z"
+  },
+  {
+   "id": "1vs32gd",
+   "tvgId": "ANTENNAFamily.ru@HD",
+   "name": "ANTENNA Family",
+   "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/dlya-semi/picon.png",
+   "url": "https://live.antenna-tv.com/dlya-semi/index.m3u8",
+   "country": "RU",
+   "countryName": "Russia",
+   "categories": [
+    "Family"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 5461,
+   "checkedAt": "2026-12-07T08:13:19.556Z"
+  },
+  {
+   "id": "ym4bx9",
+   "tvgId": "ANTENNAFantasy.ru@HD",
+   "name": "ANTENNA Fantasy",
+   "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/fentezi/picon.png",
+   "url": "https://live.antenna-tv.com/fentezi/index.m3u8",
+   "country": "RU",
+   "countryName": "Russia",
+   "categories": [
+    "Movies"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 1678,
+   "checkedAt": "2026-12-07T08:13:15.781Z"
+  },
+  {
+   "id": "2icjcf",
+   "tvgId": "ANTENNAGermanCinema.ru@HD",
+   "name": "ANTENNA German Cinema",
+   "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/nemeckoe/picon.png",
+   "url": "https://live.antenna-tv.com/nemeckoe/index.m3u8",
+   "country": "RU",
+   "countryName": "Russia",
+   "categories": [
+    "Movies"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 1262,
+   "checkedAt": "2026-12-07T08:13:15.401Z"
+  },
+  {
+   "id": "11wmn6k",
+   "tvgId": "ANTENNAHistoryMovies.ru@HD",
+   "name": "ANTENNA History Movies",
+   "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/istoriya/picon.png",
+   "url": "https://live.antenna-tv.com/istoriya/index.m3u8",
+   "country": "RU",
+   "countryName": "Russia",
+   "categories": [
+    "Movies"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 1882,
+   "checkedAt": "2026-12-07T08:13:16.311Z"
+  },
+  {
+   "id": "1q57cq6",
+   "tvgId": "ANTENNAHollywoodClassics.ru@HD",
+   "name": "ANTENNA Hollywood Classics",
+   "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/gollivud-klassika/picon.png",
+   "url": "https://live.antenna-tv.com/gollivud-klassika/index.m3u8",
+   "country": "RU",
+   "countryName": "Russia",
+   "categories": [
+    "Classic"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 3323,
+   "checkedAt": "2026-12-07T08:13:17.824Z"
+  },
+  {
+   "id": "vik5qk",
+   "tvgId": "ANTENNAHorror.ru@HD",
+   "name": "ANTENNA Horror",
+   "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/uzhasy/picon.png",
+   "url": "https://live.antenna-tv.com/uzhasy/index.m3u8",
+   "country": "RU",
+   "countryName": "Russia",
+   "categories": [
+    "Movies"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 3226,
+   "checkedAt": "2026-12-07T08:13:17.888Z"
+  },
+  {
+   "id": "1tfwc2v",
+   "tvgId": "ANTENNAHorrorComedy.ru@HD",
+   "name": "ANTENNA Horror Comedy",
+   "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-uzhasov/picon.png",
+   "url": "https://live.antenna-tv.com/komedii-uzhasov/index.m3u8",
+   "country": "RU",
+   "countryName": "Russia",
+   "categories": [
+    "Comedy"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 5867,
+   "checkedAt": "2026-12-07T08:13:20.652Z"
+  },
+  {
+   "id": "yq8rpz",
+   "tvgId": "ANTENNAKids.ru@HD",
+   "name": "ANTENNA Kids",
+   "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detskoe/picon.png",
+   "url": "https://live.antenna-tv.com/detskoe/index.m3u8",
+   "country": "RU",
+   "countryName": "Russia",
+   "categories": [
+    "Kids"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 889,
+   "checkedAt": "2026-12-07T08:13:16.145Z"
+  },
+  {
+   "id": "ikmb44",
+   "tvgId": "ANTENNAKoreanCinema.ru@HD",
+   "name": "ANTENNA Korean Cinema",
+   "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/koreyskoe/picon.png",
+   "url": "https://live.antenna-tv.com/koreyskoe/index.m3u8",
+   "country": "RU",
+   "countryName": "Russia",
+   "categories": [
+    "Movies"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 3184,
+   "checkedAt": "2026-12-07T08:13:18.527Z"
+  },
+  {
+   "id": "106zlof",
+   "tvgId": "ANTENNAMafiaGangsters.ru@HD",
+   "name": "ANTENNA Mafia & Gangsters",
+   "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/mafiya/picon.png",
+   "url": "https://live.antenna-tv.com/mafiya/index.m3u8",
+   "country": "RU",
+   "countryName": "Russia",
+   "categories": [
+    "Movies"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 1108,
+   "checkedAt": "2026-12-07T08:13:16.509Z"
+  },
+  {
+   "id": "12n2zyk",
+   "tvgId": "ANTENNAMartialArts.ru@HD",
+   "name": "ANTENNA Martial Arts",
+   "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boevye-iskusstva/picon.png",
+   "url": "https://live.antenna-tv.com/boevye-iskusstva/index.m3u8",
+   "country": "RU",
+   "countryName": "Russia",
+   "categories": [
+    "Movies"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 3240,
+   "checkedAt": "2026-12-07T08:13:18.809Z"
+  },
+  {
+   "id": "afiex0",
+   "tvgId": "ANTENNAMonstersZombies.ru@HD",
+   "name": "ANTENNA Monsters & Zombies",
+   "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/monstry/picon.png",
+   "url": "https://live.antenna-tv.com/monstry/index.m3u8",
+   "country": "RU",
+   "countryName": "Russia",
+   "categories": [
+    "Movies"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 3091,
+   "checkedAt": "2026-12-07T08:13:18.872Z"
+  },
+  {
+   "id": "wt145i",
+   "tvgId": "ANTENNANewReleases.ru@HD",
+   "name": "ANTENNA New Releases",
+   "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novinki/picon.png",
+   "url": "https://live.antenna-tv.com/novinki/index.m3u8",
+   "country": "RU",
+   "countryName": "Russia",
+   "categories": [
+    "Movies"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 3642,
+   "checkedAt": "2026-12-07T08:13:27.753Z"
   },
   {
    "id": "9pt9p2",
@@ -1811,8 +2242,40 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1861,
-   "checkedAt": "2026-12-06T20:31:51.080Z"
+   "latencyMs": 2658,
+   "checkedAt": "2026-12-07T08:13:18.959Z"
+  },
+  {
+   "id": "1otewmk",
+   "tvgId": "ANTENNAWar.ru@HD",
+   "name": "ANTENNA War",
+   "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/voennye/picon.png",
+   "url": "https://live.antenna-tv.com/voennye/index.m3u8",
+   "country": "RU",
+   "countryName": "Russia",
+   "categories": [
+    "Movies"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 975,
+   "checkedAt": "2026-12-07T08:13:18.742Z"
+  },
+  {
+   "id": "963cx4",
+   "tvgId": "ANTENNAWesterns.ru@HD",
+   "name": "ANTENNA Westerns",
+   "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vesterny/picon.png",
+   "url": "https://live.antenna-tv.com/vesterny/index.m3u8",
+   "country": "RU",
+   "countryName": "Russia",
+   "categories": [
+    "Movies"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 1214,
+   "checkedAt": "2026-12-07T08:13:19.038Z"
   },
   {
    "id": "1w4pka6",
@@ -1827,8 +2290,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1386,
-   "checkedAt": "2026-12-06T20:31:50.919Z"
+   "latencyMs": 799,
+   "checkedAt": "2026-12-07T08:13:18.687Z"
   },
   {
    "id": "4myye0",
@@ -1843,8 +2306,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1630,
-   "checkedAt": "2026-12-06T20:31:51.195Z"
+   "latencyMs": 1521,
+   "checkedAt": "2026-12-07T08:13:19.436Z"
   },
   {
    "id": "1r7oge8",
@@ -1859,8 +2322,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 189,
-   "checkedAt": "2026-12-06T20:31:49.770Z"
+   "latencyMs": 215,
+   "checkedAt": "2026-12-07T08:13:18.594Z"
   },
   {
    "id": "1uwqdoa",
@@ -1875,8 +2338,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1349,
-   "checkedAt": "2026-12-06T20:31:50.974Z"
+   "latencyMs": 2308,
+   "checkedAt": "2026-12-07T08:13:20.835Z"
   },
   {
    "id": "16u2o85",
@@ -1891,8 +2354,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1509,
-   "checkedAt": "2026-12-06T20:31:51.171Z"
+   "latencyMs": 1533,
+   "checkedAt": "2026-12-07T08:13:20.127Z"
   },
   {
    "id": "1o5wlb4",
@@ -1907,8 +2370,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1322,
-   "checkedAt": "2026-12-06T20:31:50.986Z"
+   "latencyMs": 1432,
+   "checkedAt": "2026-12-07T08:13:20.119Z"
   },
   {
    "id": "1vs2aed",
@@ -1923,8 +2386,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1598,
-   "checkedAt": "2026-12-06T20:31:51.284Z"
+   "latencyMs": 2499,
+   "checkedAt": "2026-12-07T08:13:21.241Z"
   },
   {
    "id": "118w0k6",
@@ -1939,8 +2402,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1406,
-   "checkedAt": "2026-12-06T20:31:51.150Z"
+   "latencyMs": 2516,
+   "checkedAt": "2026-12-07T08:13:21.325Z"
   },
   {
    "id": "16dco54",
@@ -1955,8 +2418,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 2913,
-   "checkedAt": "2026-12-06T20:31:52.661Z"
+   "latencyMs": 3018,
+   "checkedAt": "2026-12-07T08:13:21.890Z"
   },
   {
    "id": "w5mad4",
@@ -1973,8 +2436,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 1601,
-   "checkedAt": "2026-12-06T20:31:51.352Z"
+   "latencyMs": 1406,
+   "checkedAt": "2026-12-07T08:13:20.365Z"
   },
   {
    "id": "7ra43o",
@@ -1989,56 +2452,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1505,
-   "checkedAt": "2026-12-06T20:31:51.275Z"
-  },
-  {
-   "id": "3mb948",
-   "tvgId": "Astrahan24.ru@SD",
-   "name": "Astrahan 24",
-   "logo": "https://i.imgur.com/9WcnjQN.png",
-   "url": "https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8",
-   "country": "RU",
-   "countryName": "Russia",
-   "categories": [
-    "News"
-   ],
-   "flags": [],
-   "requiresHeaders": false,
-   "latencyMs": 1710,
-   "checkedAt": "2026-12-06T20:31:51.508Z"
-  },
-  {
-   "id": "1tigbnx",
-   "tvgId": "AstrahanRuSport.ru@SD",
-   "name": "Astrahan.Ru Sport",
-   "logo": "https://i.imgur.com/BKaEtqL.png",
-   "url": "https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8",
-   "country": "RU",
-   "countryName": "Russia",
-   "categories": [
-    "Sports"
-   ],
-   "flags": [],
-   "requiresHeaders": false,
-   "latencyMs": 1700,
-   "checkedAt": "2026-12-06T20:31:51.511Z"
-  },
-  {
-   "id": "3argmd",
-   "tvgId": "AstrahanRuTV.ru@SD",
-   "name": "Astrahan.Ru TV",
-   "logo": "https://i.imgur.com/w4ys6zm.png",
-   "url": "https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8",
-   "country": "RU",
-   "countryName": "Russia",
-   "categories": [
-    "General"
-   ],
-   "flags": [],
-   "requiresHeaders": false,
-   "latencyMs": 1094,
-   "checkedAt": "2026-12-06T20:31:51.497Z"
+   "latencyMs": 2428,
+   "checkedAt": "2026-12-07T08:13:21.466Z"
   },
   {
    "id": "2oq3qs",
@@ -2053,8 +2468,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 810,
-   "checkedAt": "2026-12-06T20:31:51.556Z"
+   "latencyMs": 2148,
+   "checkedAt": "2026-12-07T08:13:21.558Z"
   },
   {
    "id": "1m7rrzb",
@@ -2069,8 +2484,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 538,
-   "checkedAt": "2026-12-06T20:31:51.457Z"
+   "latencyMs": 1336,
+   "checkedAt": "2026-12-07T08:13:20.772Z"
   },
   {
    "id": "y7qqcs",
@@ -2085,8 +2500,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 890,
-   "checkedAt": "2026-12-06T20:31:51.864Z"
+   "latencyMs": 2392,
+   "checkedAt": "2026-12-07T08:13:21.948Z"
   },
   {
    "id": "ibisb2",
@@ -2101,8 +2516,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 637,
-   "checkedAt": "2026-12-06T20:31:51.623Z"
+   "latencyMs": 1318,
+   "checkedAt": "2026-12-07T08:13:21.437Z"
   },
   {
    "id": "1bovvxi",
@@ -2117,24 +2532,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 550,
-   "checkedAt": "2026-12-06T20:31:51.630Z"
-  },
-  {
-   "id": "69g41k",
-   "tvgId": "AutoPlus.ru@SD",
-   "name": "Auto Plus",
-   "logo": "https://i.imgur.com/sVc8cFt.png",
-   "url": "https://stream8.cinerama.uz/1036/tracks-v1a1/mono.m3u8",
-   "country": "RU",
-   "countryName": "Russia",
-   "categories": [
-    "Auto"
-   ],
-   "flags": [],
-   "requiresHeaders": false,
-   "latencyMs": 1476,
-   "checkedAt": "2026-12-06T20:31:52.626Z"
+   "latencyMs": 1443,
+   "checkedAt": "2026-12-07T08:13:21.570Z"
   },
   {
    "id": "xwpmn1",
@@ -2149,8 +2548,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 13150,
-   "checkedAt": "2026-12-06T20:32:04.321Z"
+   "latencyMs": 10912,
+   "checkedAt": "2026-12-07T08:13:31.235Z"
   },
   {
    "id": "11x8awm",
@@ -2165,8 +2564,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 47,
-   "checkedAt": "2026-12-06T20:31:51.243Z"
+   "latencyMs": 1296,
+   "checkedAt": "2026-12-07T08:13:21.661Z"
   },
   {
    "id": "181x9se",
@@ -2181,8 +2580,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 225,
-   "checkedAt": "2026-12-06T20:31:51.468Z"
+   "latencyMs": 1032,
+   "checkedAt": "2026-12-07T08:13:21.684Z"
   },
   {
    "id": "wwsk8m",
@@ -2197,8 +2596,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 863,
-   "checkedAt": "2026-12-06T20:31:52.138Z"
+   "latencyMs": 1579,
+   "checkedAt": "2026-12-07T08:13:22.351Z"
   },
   {
    "id": "9siyha",
@@ -2213,8 +2612,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 925,
-   "checkedAt": "2026-12-06T20:31:52.209Z"
+   "latencyMs": 1542,
+   "checkedAt": "2026-12-07T08:13:22.348Z"
   },
   {
    "id": "7fjpfb",
@@ -2229,8 +2628,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 443,
-   "checkedAt": "2026-12-06T20:31:51.795Z"
+   "latencyMs": 1203,
+   "checkedAt": "2026-12-07T08:13:22.038Z"
   },
   {
    "id": "13c3r13",
@@ -2245,24 +2644,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 159,
-   "checkedAt": "2026-12-06T20:31:51.616Z"
-  },
-  {
-   "id": "4zdywe",
-   "tvgId": "Bashkortostan24.ru@SD",
-   "name": "Bashkortostan 24",
-   "logo": "https://i.imgur.com/s34Wtz6.png",
-   "url": "https://live-gtrk.smotrim.ru/vgtrk/ufa/bashkortostan24-hd/index.m3u8",
-   "country": "RU",
-   "countryName": "Russia",
-   "categories": [
-    "General"
-   ],
-   "flags": [],
-   "requiresHeaders": false,
-   "latencyMs": 466,
-   "checkedAt": "2026-12-06T20:31:52.089Z"
+   "latencyMs": 840,
+   "checkedAt": "2026-12-07T08:13:22.081Z"
   },
   {
    "id": "mjo78w",
@@ -2277,8 +2660,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 602,
-   "checkedAt": "2026-12-06T20:31:52.466Z"
+   "latencyMs": 859,
+   "checkedAt": "2026-12-07T08:13:22.807Z"
   },
   {
    "id": "1au6rqe",
@@ -2293,8 +2676,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 28,
-   "checkedAt": "2026-12-06T20:31:51.921Z"
+   "latencyMs": 550,
+   "checkedAt": "2026-12-07T08:13:22.588Z"
   },
   {
    "id": "37yp1y",
@@ -2309,8 +2692,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 567,
-   "checkedAt": "2026-12-06T20:31:52.488Z"
+   "latencyMs": 981,
+   "checkedAt": "2026-12-07T08:13:23.142Z"
   },
   {
    "id": "go8bjn",
@@ -2325,8 +2708,24 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 12353,
-   "checkedAt": "2026-12-06T20:32:04.442Z"
+   "latencyMs": 12088,
+   "checkedAt": "2026-12-07T08:13:34.257Z"
+  },
+  {
+   "id": "1s1v6xo",
+   "tvgId": "BBCNews.uk@SouthAsia",
+   "name": "BBC News South Asia",
+   "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BBC_NEWS/images/LOGO_HD/image.png",
+   "url": "https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8",
+   "country": "GB",
+   "countryName": "United Kingdom",
+   "categories": [
+    "News"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 1618,
+   "checkedAt": "2026-12-07T08:13:23.993Z"
   },
   {
    "id": "1raxbsv",
@@ -2341,8 +2740,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1369,
-   "checkedAt": "2026-12-06T20:31:53.743Z"
+   "latencyMs": 2110,
+   "checkedAt": "2026-12-07T08:13:24.698Z"
   },
   {
    "id": "1hggcza",
@@ -2357,8 +2756,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 778,
-   "checkedAt": "2026-12-06T20:31:53.391Z"
+   "latencyMs": 1292,
+   "checkedAt": "2026-12-07T08:13:24.193Z"
   },
   {
    "id": "2p88op",
@@ -2373,8 +2772,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 69,
-   "checkedAt": "2026-12-06T20:31:52.685Z"
+   "latencyMs": 430,
+   "checkedAt": "2026-12-07T08:13:23.513Z"
   },
   {
    "id": "gjcx47",
@@ -2389,24 +2788,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 774,
-   "checkedAt": "2026-12-06T20:31:53.400Z"
-  },
-  {
-   "id": "1t3zt1h",
-   "tvgId": "Belgorod24.ru@SD",
-   "name": "Belgorod 24",
-   "logo": "https://i.imgur.com/EEirvyx.png",
-   "url": "https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8",
-   "country": "RU",
-   "countryName": "Russia",
-   "categories": [
-    "General"
-   ],
-   "flags": [],
-   "requiresHeaders": false,
-   "latencyMs": 1216,
-   "checkedAt": "2026-12-06T20:31:53.877Z"
+   "latencyMs": 1600,
+   "checkedAt": "2026-12-07T08:13:24.684Z"
   },
   {
    "id": "1i0ytf7",
@@ -2421,8 +2804,24 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 980,
-   "checkedAt": "2026-12-06T20:31:53.664Z"
+   "latencyMs": 2752,
+   "checkedAt": "2026-12-07T08:13:25.890Z"
+  },
+  {
+   "id": "11e8nvs",
+   "tvgId": "BihorTV.ro@SD",
+   "name": "Bihor TV",
+   "logo": "https://static.wikia.nocookie.net/logopedia/images/d/d8/Bihortvlogo.png/revision/latest/scale-to-width-down/1000?cb=20241223065621",
+   "url": "https://bihor-tv.ro/hls/bihortv.m3u8",
+   "country": "RO",
+   "countryName": "Romania",
+   "categories": [
+    "General"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 4284,
+   "checkedAt": "2026-12-07T08:13:27.426Z"
   },
   {
    "id": "t2wj20",
@@ -2437,8 +2836,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1046,
-   "checkedAt": "2026-12-06T20:31:53.981Z"
+   "latencyMs": 1623,
+   "checkedAt": "2026-12-07T08:13:24.897Z"
   },
   {
    "id": "1p624td",
@@ -2453,8 +2852,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1369,
-   "checkedAt": "2026-12-06T20:31:55.033Z"
+   "latencyMs": 3533,
+   "checkedAt": "2026-12-07T08:13:27.108Z"
   },
   {
    "id": "zh2mo6",
@@ -2469,8 +2868,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 683,
-   "checkedAt": "2026-12-06T20:31:54.397Z"
+   "latencyMs": 2711,
+   "checkedAt": "2026-12-07T08:13:26.704Z"
   },
   {
    "id": "1t87jqb",
@@ -2485,8 +2884,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 750,
-   "checkedAt": "2026-12-06T20:31:54.493Z"
+   "latencyMs": 928,
+   "checkedAt": "2026-12-07T08:13:25.121Z"
   },
   {
    "id": "gonvwq",
@@ -2502,8 +2901,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 241,
-   "checkedAt": "2026-12-06T20:31:54.118Z"
+   "latencyMs": 252,
+   "checkedAt": "2026-12-07T08:13:24.477Z"
   },
   {
    "id": "1ej0dw5",
@@ -2518,8 +2917,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 709,
-   "checkedAt": "2026-12-06T20:31:54.698Z"
+   "latencyMs": 898,
+   "checkedAt": "2026-12-07T08:13:25.375Z"
   },
   {
    "id": "w5h24x",
@@ -2535,8 +2934,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 536,
-   "checkedAt": "2026-12-06T20:31:54.770Z"
+   "latencyMs": 1736,
+   "checkedAt": "2026-12-07T08:13:26.434Z"
   },
   {
    "id": "vr0fnq",
@@ -2551,8 +2950,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1592,
-   "checkedAt": "2026-12-06T20:31:56.578Z"
+   "latencyMs": 3183,
+   "checkedAt": "2026-12-07T08:13:28.558Z"
   },
   {
    "id": "1jx7b67",
@@ -2567,8 +2966,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1566,
-   "checkedAt": "2026-12-06T20:31:56.557Z"
+   "latencyMs": 2241,
+   "checkedAt": "2026-12-07T08:13:27.853Z"
   },
   {
    "id": "o858h2",
@@ -2583,8 +2982,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 385,
-   "checkedAt": "2026-12-06T20:31:55.418Z"
+   "latencyMs": 1936,
+   "checkedAt": "2026-12-07T08:13:27.598Z"
   },
   {
    "id": "ojfla",
@@ -2601,8 +3000,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 396,
-   "checkedAt": "2026-12-06T20:31:55.463Z"
+   "latencyMs": 1111,
+   "checkedAt": "2026-12-07T08:13:26.829Z"
   },
   {
    "id": "13undd8",
@@ -2619,8 +3018,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 640,
-   "checkedAt": "2026-12-06T20:31:56.103Z"
+   "latencyMs": 1414,
+   "checkedAt": "2026-12-07T08:13:27.848Z"
   },
   {
    "id": "1y8q30k",
@@ -2635,8 +3034,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 64,
-   "checkedAt": "2026-12-06T20:31:55.482Z"
+   "latencyMs": 1076,
+   "checkedAt": "2026-12-07T08:13:27.261Z"
   },
   {
    "id": "192htpw",
@@ -2651,8 +3050,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 565,
-   "checkedAt": "2026-12-06T20:31:56.047Z"
+   "latencyMs": 1483,
+   "checkedAt": "2026-12-07T08:13:28.122Z"
   },
   {
    "id": "4lomsp",
@@ -2667,8 +3066,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 757,
-   "checkedAt": "2026-12-06T20:31:56.280Z"
+   "latencyMs": 1532,
+   "checkedAt": "2026-12-07T08:13:28.237Z"
   },
   {
    "id": "z1zzly",
@@ -2683,8 +3082,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1442,
-   "checkedAt": "2026-12-06T20:31:57.179Z"
+   "latencyMs": 1984,
+   "checkedAt": "2026-12-07T08:13:29.092Z"
   },
   {
    "id": "rmaxgz",
@@ -2699,8 +3098,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 291,
-   "checkedAt": "2026-12-06T20:31:58.242Z"
+   "latencyMs": 713,
+   "checkedAt": "2026-12-07T08:13:30.938Z"
   },
   {
    "id": "3vhqwp",
@@ -2717,8 +3116,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 1513,
-   "checkedAt": "2026-12-06T20:31:59.550Z"
+   "latencyMs": 3192,
+   "checkedAt": "2026-12-07T08:13:33.424Z"
   },
   {
    "id": "1trketq",
@@ -2733,8 +3132,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 149,
-   "checkedAt": "2026-12-06T20:31:58.188Z"
+   "latencyMs": 1021,
+   "checkedAt": "2026-12-07T08:13:31.392Z"
   },
   {
    "id": "18l8a2v",
@@ -2749,8 +3148,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1126,
-   "checkedAt": "2026-12-06T20:31:59.214Z"
+   "latencyMs": 1875,
+   "checkedAt": "2026-12-07T08:13:32.506Z"
   },
   {
    "id": "1dcub42",
@@ -2765,8 +3164,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 43,
-   "checkedAt": "2026-12-06T20:31:58.231Z"
+   "latencyMs": 75,
+   "checkedAt": "2026-12-07T08:13:30.716Z"
   },
   {
    "id": "1xlyntb",
@@ -2781,8 +3180,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 139,
-   "checkedAt": "2026-12-06T20:31:58.370Z"
+   "latencyMs": 899,
+   "checkedAt": "2026-12-07T08:13:31.615Z"
   },
   {
    "id": "1nnvm1q",
@@ -2797,8 +3196,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1598,
-   "checkedAt": "2026-12-06T20:31:59.840Z"
+   "latencyMs": 1403,
+   "checkedAt": "2026-12-07T08:13:32.216Z"
   },
   {
    "id": "14yqjig",
@@ -2813,8 +3212,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 106,
-   "checkedAt": "2026-12-06T20:31:56.153Z"
+   "latencyMs": 2063,
+   "checkedAt": "2026-12-07T08:13:29.489Z"
   },
   {
    "id": "1rdisvf",
@@ -2829,8 +3228,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 213,
-   "checkedAt": "2026-12-06T20:31:56.316Z"
+   "latencyMs": 842,
+   "checkedAt": "2026-12-07T08:13:28.440Z"
   },
   {
    "id": "1ffhhsf",
@@ -2845,8 +3244,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1525,
-   "checkedAt": "2026-12-06T20:31:57.678Z"
+   "latencyMs": 3060,
+   "checkedAt": "2026-12-07T08:13:30.813Z"
   },
   {
    "id": "1no4xx",
@@ -2861,8 +3260,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 193,
-   "checkedAt": "2026-12-06T20:31:56.473Z"
+   "latencyMs": 474,
+   "checkedAt": "2026-12-07T08:13:28.286Z"
   },
   {
    "id": "89hdku",
@@ -2879,8 +3278,8 @@
     "Geo-blocked"
    ],
    "requiresHeaders": false,
-   "latencyMs": 341,
-   "checkedAt": "2026-12-06T20:31:59.200Z"
+   "latencyMs": 785,
+   "checkedAt": "2026-12-07T08:13:32.435Z"
   },
   {
    "id": "79aoli",
@@ -2897,8 +3296,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 179,
-   "checkedAt": "2026-12-06T20:31:59.045Z"
+   "latencyMs": 1186,
+   "checkedAt": "2026-12-07T08:13:32.848Z"
   },
   {
    "id": "1tet6a8",
@@ -2913,8 +3312,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 346,
-   "checkedAt": "2026-12-06T20:31:59.245Z"
+   "latencyMs": 853,
+   "checkedAt": "2026-12-07T08:13:32.563Z"
   },
   {
    "id": "fooo2j",
@@ -2929,8 +3328,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1721,
-   "checkedAt": "2026-12-06T20:31:58.037Z"
+   "latencyMs": 3081,
+   "checkedAt": "2026-12-07T08:13:30.929Z"
   },
   {
    "id": "1ahddi5",
@@ -2945,8 +3344,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 14,
-   "checkedAt": "2026-12-06T20:31:56.398Z"
+   "latencyMs": 31,
+   "checkedAt": "2026-12-07T08:13:27.884Z"
   },
   {
    "id": "b9ylsc",
@@ -2963,8 +3362,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 930,
-   "checkedAt": "2026-12-06T20:31:57.341Z"
+   "latencyMs": 771,
+   "checkedAt": "2026-12-07T08:13:28.889Z"
   },
   {
    "id": "iagdoz",
@@ -2979,8 +3378,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1064,
-   "checkedAt": "2026-12-06T20:32:00.063Z"
+   "latencyMs": 2213,
+   "checkedAt": "2026-12-07T08:13:34.174Z"
   },
   {
    "id": "142fd64",
@@ -2996,8 +3395,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 325,
-   "checkedAt": "2026-12-06T20:31:59.336Z"
+   "latencyMs": 777,
+   "checkedAt": "2026-12-07T08:13:32.751Z"
   },
   {
    "id": "1r3gdvf",
@@ -3012,8 +3411,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 650,
-   "checkedAt": "2026-12-06T20:31:59.695Z"
+   "latencyMs": 2725,
+   "checkedAt": "2026-12-07T08:13:34.767Z"
   },
   {
    "id": "1ecyzxw",
@@ -3028,8 +3427,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 12,
-   "checkedAt": "2026-12-06T20:31:56.424Z"
+   "latencyMs": 30,
+   "checkedAt": "2026-12-07T08:13:28.153Z"
   },
   {
    "id": "py72ks",
@@ -3046,24 +3445,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 673,
-   "checkedAt": "2026-12-06T20:31:57.146Z"
-  },
-  {
-   "id": "djt247",
-   "tvgId": "Canal4SanJuan.ar@SD",
-   "name": "Canal 4 San Juan",
-   "logo": "https://i.imgur.com/MsCnwRA.png",
-   "url": "https://streamlov.alsolnet.com/canal4sanjuan/live/playlist.m3u8",
-   "country": "AR",
-   "countryName": "Argentina",
-   "categories": [
-    "General"
-   ],
-   "flags": [],
-   "requiresHeaders": false,
-   "latencyMs": 19,
-   "checkedAt": "2026-12-06T20:31:56.576Z"
+   "latencyMs": 907,
+   "checkedAt": "2026-12-07T08:13:29.137Z"
   },
   {
    "id": "1ew6got",
@@ -3078,8 +3461,24 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1463,
-   "checkedAt": "2026-12-06T20:31:58.039Z"
+   "latencyMs": 2645,
+   "checkedAt": "2026-12-07T08:13:30.931Z"
+  },
+  {
+   "id": "ihxjko",
+   "tvgId": "Canal4Tenerife.es@Main",
+   "name": "Canal 4 Tenerife",
+   "logo": "https://i.imgur.com/Egymir4.png",
+   "url": "https://videoserver.tmcreativos.com:19360/hkbpjryheu/hkbpjryheu.m3u8",
+   "country": "ES",
+   "countryName": "Spain",
+   "categories": [
+    "General"
+   ],
+   "flags": [],
+   "requiresHeaders": false,
+   "latencyMs": 690,
+   "checkedAt": "2026-12-07T08:13:29.130Z"
   },
   {
    "id": "9jfp66",
@@ -3094,8 +3493,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1705,
-   "checkedAt": "2026-12-06T20:31:58.283Z"
+   "latencyMs": 3163,
+   "checkedAt": "2026-12-07T08:13:31.650Z"
   },
   {
    "id": "o0p9j9",
@@ -3112,8 +3511,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 173,
-   "checkedAt": "2026-12-06T20:31:59.324Z"
+   "latencyMs": 192,
+   "checkedAt": "2026-12-07T08:13:32.358Z"
   },
   {
    "id": "13ritup",
@@ -3128,8 +3527,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 931,
-   "checkedAt": "2026-12-06T20:32:00.131Z"
+   "latencyMs": 1842,
+   "checkedAt": "2026-12-07T08:13:34.058Z"
   },
   {
    "id": "if90jy",
@@ -3146,8 +3545,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 531,
-   "checkedAt": "2026-12-06T20:31:57.638Z"
+   "latencyMs": 543,
+   "checkedAt": "2026-12-07T08:13:29.101Z"
   },
   {
    "id": "a976sy",
@@ -3162,24 +3561,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 19,
-   "checkedAt": "2026-12-06T20:31:57.165Z"
-  },
-  {
-   "id": "vidh8t",
-   "tvgId": "Canal5TVCozumel.mx@SD",
-   "name": "Canal 5 TV Cozumel",
-   "logo": "https://i.imgur.com/0nzNMuP.jpeg",
-   "url": "https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8",
-   "country": "MX",
-   "countryName": "Mexico",
-   "categories": [
-    "General"
-   ],
-   "flags": [],
-   "requiresHeaders": false,
-   "latencyMs": 124,
-   "checkedAt": "2026-12-06T20:31:57.303Z"
+   "latencyMs": 29,
+   "checkedAt": "2026-12-07T08:13:28.691Z"
   },
   {
    "id": "6943oe",
@@ -3194,8 +3577,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 2698,
-   "checkedAt": "2026-12-06T20:31:59.906Z"
+   "latencyMs": 3409,
+   "checkedAt": "2026-12-07T08:13:32.501Z"
   },
   {
    "id": "1pi72ir",
@@ -3210,8 +3593,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 368,
-   "checkedAt": "2026-12-06T20:31:57.709Z"
+   "latencyMs": 871,
+   "checkedAt": "2026-12-07T08:13:30.001Z"
   },
   {
    "id": "c33unf",
@@ -3226,24 +3609,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 34,
-   "checkedAt": "2026-12-06T20:31:57.672Z"
-  },
-  {
-   "id": "1coaeua",
-   "tvgId": "Canal7Salta.ar@SD",
-   "name": "Canal 7 Salta",
-   "logo": "https://i.imgur.com/CudG6sl.png",
-   "url": "https://vivo.solumedia.com:19360/cooperativa/cooperativa.m3u8",
-   "country": "AR",
-   "countryName": "Argentina",
-   "categories": [
-    "General"
-   ],
-   "flags": [],
-   "requiresHeaders": false,
-   "latencyMs": 55,
-   "checkedAt": "2026-12-06T20:31:57.727Z"
+   "latencyMs": 27,
+   "checkedAt": "2026-12-07T08:13:29.164Z"
   },
   {
    "id": "1xnstzd",
@@ -3258,8 +3625,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1333,
-   "checkedAt": "2026-12-06T20:31:59.011Z"
+   "latencyMs": 2724,
+   "checkedAt": "2026-12-07T08:13:31.951Z"
   },
   {
    "id": "12438bs",
@@ -3274,8 +3641,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 14,
-   "checkedAt": "2026-12-06T20:31:57.723Z"
+   "latencyMs": 26,
+   "checkedAt": "2026-12-07T08:13:29.271Z"
   },
   {
    "id": "3fianm",
@@ -3292,8 +3659,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 166,
-   "checkedAt": "2026-12-06T20:31:57.889Z"
+   "latencyMs": 1100,
+   "checkedAt": "2026-12-07T08:13:30.371Z"
   },
   {
    "id": "1p2ejw9",
@@ -3308,24 +3675,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 290,
-   "checkedAt": "2026-12-06T20:31:58.088Z"
-  },
-  {
-   "id": "f9mo34",
-   "tvgId": "CanalCoinTV.es@SD",
-   "name": "Canal Coin TV",
-   "logo": "https://i.imgur.com/3QPJIpa.png",
-   "url": "https://canalcoin.garjim.es/hls/directo.m3u8",
-   "country": "ES",
-   "countryName": "Spain",
-   "categories": [
-    "General"
-   ],
-   "flags": [],
-   "requiresHeaders": false,
-   "latencyMs": 862,
-   "checkedAt": "2026-12-06T20:32:00.107Z"
+   "latencyMs": 1823,
+   "checkedAt": "2026-12-07T08:13:31.312Z"
   },
   {
    "id": "1w2dlks",
@@ -3340,59 +3691,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 523,
-   "checkedAt": "2026-12-06T20:31:59.847Z"
-  },
-  {
-   "id": "1dmqu24",
-   "tvgId": "CanalDiocesano.es@SD",
-   "name": "Canal Diocesano",
-   "logo": "https://i.imgur.com/uWhVKL3.png",
-   "url": "https://nlb2-live.emitstream.com/hls/5i3pxfuz4az356yu22ij/master.m3u8",
-   "country": "ES",
-   "countryName": "Spain",
-   "categories": [
-    "General"
-   ],
-   "flags": [],
-   "requiresHeaders": false,
-   "latencyMs": 863,
-   "checkedAt": "2026-12-06T20:32:00.199Z"
-  },
-  {
-   "id": "11awr9",
-   "tvgId": "CanalDonana.es@SD",
-   "name": "Canal Donana",
-   "logo": "https://i.imgur.com/0WrKIxm.png",
-   "url": "https://secure5.todostreaming.es/live/division-alm.m3u8",
-   "country": "ES",
-   "countryName": "Spain",
-   "categories": [
-    "General"
-   ],
-   "flags": [
-    "Not 24/7"
-   ],
-   "requiresHeaders": false,
-   "latencyMs": 1375,
-   "checkedAt": "2026-12-06T20:32:00.956Z"
-  },
-  {
-   "id": "1sbgl7z",
-   "tvgId": "CanalFDR.br@SD",
-   "name": "Canal FDR",
-   "logo": "https://i.imgur.com/7SE4CkE.png",
-   "url": "https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8",
-   "country": "BR",
-   "countryName": "Brazil",
-   "categories": [
-    "Education",
-    "General"
-   ],
-   "flags": [],
-   "requiresHeaders": false,
-   "latencyMs": 378,
-   "checkedAt": "2026-12-06T20:32:00.073Z"
+   "latencyMs": 899,
+   "checkedAt": "2026-12-07T08:13:33.257Z"
   },
   {
    "id": "691i6s",
@@ -3407,8 +3707,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 967,
-   "checkedAt": "2026-12-06T20:32:00.814Z"
+   "latencyMs": 2456,
+   "checkedAt": "2026-12-07T08:13:34.981Z"
   },
   {
    "id": "rfse8w",
@@ -3423,8 +3723,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 299,
-   "checkedAt": "2026-12-06T20:32:00.156Z"
+   "latencyMs": 1910,
+   "checkedAt": "2026-12-07T08:13:34.473Z"
   },
   {
    "id": "16e4qj3",
@@ -3441,8 +3741,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 408,
-   "checkedAt": "2026-12-06T20:32:00.314Z"
+   "latencyMs": 1098,
+   "checkedAt": "2026-12-07T08:13:33.779Z"
   },
   {
    "id": "13kj0p2",
@@ -3459,8 +3759,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 528,
-   "checkedAt": "2026-12-06T20:32:00.641Z"
+   "latencyMs": 983,
+   "checkedAt": "2026-12-07T08:13:34.233Z"
   },
   {
    "id": "p2ln1n",
@@ -3475,8 +3775,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 660,
-   "checkedAt": "2026-12-06T20:32:00.796Z"
+   "latencyMs": 1889,
+   "checkedAt": "2026-12-07T08:13:35.247Z"
   },
   {
    "id": "gem400",
@@ -3492,8 +3792,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 790,
-   "checkedAt": "2026-12-06T20:32:00.951Z"
+   "latencyMs": 1684,
+   "checkedAt": "2026-12-07T08:13:35.176Z"
   },
   {
    "id": "1bd2y9d",
@@ -3510,8 +3810,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 1048,
-   "checkedAt": "2026-12-06T20:32:01.656Z"
+   "latencyMs": 1818,
+   "checkedAt": "2026-12-07T08:13:35.684Z"
   },
   {
    "id": "1bakp5b",
@@ -3528,8 +3828,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 1039,
-   "checkedAt": "2026-12-06T20:32:01.680Z"
+   "latencyMs": 1644,
+   "checkedAt": "2026-12-07T08:13:35.702Z"
   },
   {
    "id": "jr899j",
@@ -3544,8 +3844,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1030,
-   "checkedAt": "2026-12-06T20:32:01.344Z"
+   "latencyMs": 1888,
+   "checkedAt": "2026-12-07T08:13:35.667Z"
   },
   {
    "id": "1envzp1",
@@ -3560,8 +3860,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 264,
-   "checkedAt": "2026-12-06T20:32:00.910Z"
+   "latencyMs": 926,
+   "checkedAt": "2026-12-07T08:13:34.984Z"
   },
   {
    "id": "124a4u1",
@@ -3576,8 +3876,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 75,
-   "checkedAt": "2026-12-06T20:32:00.855Z"
+   "latencyMs": 683,
+   "checkedAt": "2026-12-07T08:13:34.857Z"
   },
   {
    "id": "157fgqw",
@@ -3592,8 +3892,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 111,
-   "checkedAt": "2026-12-06T20:32:01.021Z"
+   "latencyMs": 822,
+   "checkedAt": "2026-12-07T08:13:35.140Z"
   },
   {
    "id": "1obss6q",
@@ -3608,8 +3908,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 31,
-   "checkedAt": "2026-12-06T20:32:00.982Z"
+   "latencyMs": 1030,
+   "checkedAt": "2026-12-07T08:13:35.503Z"
   },
   {
    "id": "1gsii86",
@@ -3624,8 +3924,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 716,
-   "checkedAt": "2026-12-06T20:32:01.685Z"
+   "latencyMs": 1470,
+   "checkedAt": "2026-12-07T08:13:36.327Z"
   },
   {
    "id": "10za7qi",
@@ -3640,8 +3940,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 940,
-   "checkedAt": "2026-12-06T20:32:01.922Z"
+   "latencyMs": 1356,
+   "checkedAt": "2026-12-07T08:13:36.337Z"
   },
   {
    "id": "2w522u",
@@ -3656,8 +3956,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1012,
-   "checkedAt": "2026-12-06T20:32:02.033Z"
+   "latencyMs": 1648,
+   "checkedAt": "2026-12-07T08:13:36.676Z"
   },
   {
    "id": "t8yosm",
@@ -3672,8 +3972,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 858,
-   "checkedAt": "2026-12-06T20:32:01.982Z"
+   "latencyMs": 1316,
+   "checkedAt": "2026-12-07T08:13:36.456Z"
   },
   {
    "id": "nafsji",
@@ -3688,8 +3988,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 104,
-   "checkedAt": "2026-12-06T20:32:01.293Z"
+   "latencyMs": 891,
+   "checkedAt": "2026-12-07T08:13:36.067Z"
   },
   {
    "id": "c2b0kc",
@@ -3704,8 +4004,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 747,
-   "checkedAt": "2026-12-06T20:32:02.040Z"
+   "latencyMs": 1452,
+   "checkedAt": "2026-12-07T08:13:36.677Z"
   },
   {
    "id": "8xple5",
@@ -3720,8 +4020,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 49,
-   "checkedAt": "2026-12-06T20:32:01.354Z"
+   "latencyMs": 1106,
+   "checkedAt": "2026-12-07T08:13:36.353Z"
   },
   {
    "id": "q4pgc6",
@@ -3736,8 +4036,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1291,
-   "checkedAt": "2026-12-06T20:32:02.635Z"
+   "latencyMs": 2052,
+   "checkedAt": "2026-12-07T08:13:37.555Z"
   },
   {
    "id": "13s0yyw",
@@ -3752,8 +4052,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1001,
-   "checkedAt": "2026-12-06T20:32:02.355Z"
+   "latencyMs": 1236,
+   "checkedAt": "2026-12-07T08:13:36.853Z"
   },
   {
    "id": "1l08tw0",
@@ -3768,8 +4068,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 299,
-   "checkedAt": "2026-12-06T20:32:01.708Z"
+   "latencyMs": 676,
+   "checkedAt": "2026-12-07T08:13:36.343Z"
   },
   {
    "id": "1wn01mf",
@@ -3784,8 +4084,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 122,
-   "checkedAt": "2026-12-06T20:32:01.778Z"
+   "latencyMs": 681,
+   "checkedAt": "2026-12-07T08:13:36.383Z"
   },
   {
    "id": "1brlo9n",
@@ -3800,8 +4100,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 490,
-   "checkedAt": "2026-12-06T20:32:02.170Z"
+   "latencyMs": 747,
+   "checkedAt": "2026-12-07T08:13:36.501Z"
   },
   {
    "id": "1odomi",
@@ -3816,8 +4116,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 532,
-   "checkedAt": "2026-12-06T20:32:02.217Z"
+   "latencyMs": 808,
+   "checkedAt": "2026-12-07T08:13:36.801Z"
   },
   {
    "id": "8rr92u",
@@ -3832,8 +4132,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 852,
-   "checkedAt": "2026-12-06T20:32:02.560Z"
+   "latencyMs": 1052,
+   "checkedAt": "2026-12-07T08:13:37.119Z"
   },
   {
    "id": "19txkh9",
@@ -3848,8 +4148,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 239,
-   "checkedAt": "2026-12-06T20:32:02.017Z"
+   "latencyMs": 659,
+   "checkedAt": "2026-12-07T08:13:36.938Z"
   },
   {
    "id": "rgzahe",
@@ -3864,8 +4164,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 6,
-   "checkedAt": "2026-12-06T20:32:01.928Z"
+   "latencyMs": 257,
+   "checkedAt": "2026-12-07T08:13:36.569Z"
   },
   {
    "id": "1jtr0s5",
@@ -3880,8 +4180,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 95,
-   "checkedAt": "2026-12-06T20:32:02.023Z"
+   "latencyMs": 392,
+   "checkedAt": "2026-12-07T08:13:36.711Z"
   },
   {
    "id": "6hkaub",
@@ -3896,8 +4196,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 865,
-   "checkedAt": "2026-12-06T20:32:02.847Z"
+   "latencyMs": 1731,
+   "checkedAt": "2026-12-07T08:13:38.058Z"
   },
   {
    "id": "13zouvm",
@@ -3912,8 +4212,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 221,
-   "checkedAt": "2026-12-06T20:32:02.238Z"
+   "latencyMs": 574,
+   "checkedAt": "2026-12-07T08:13:36.911Z"
   },
   {
    "id": "1gp5gmp",
@@ -3928,8 +4228,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 11651,
-   "checkedAt": "2026-12-06T20:32:13.674Z"
+   "latencyMs": 9270,
+   "checkedAt": "2026-12-07T08:13:45.613Z"
   },
   {
    "id": "msdr1k",
@@ -3944,8 +4244,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1046,
-   "checkedAt": "2026-12-06T20:32:03.079Z"
+   "latencyMs": 1861,
+   "checkedAt": "2026-12-07T08:13:38.214Z"
   },
   {
    "id": "1lky4j5",
@@ -3960,8 +4260,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1637,
-   "checkedAt": "2026-12-06T20:32:03.677Z"
+   "latencyMs": 2640,
+   "checkedAt": "2026-12-07T08:13:39.023Z"
   },
   {
    "id": "80ixiw",
@@ -3976,8 +4276,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 409,
-   "checkedAt": "2026-12-06T20:32:02.579Z"
+   "latencyMs": 1709,
+   "checkedAt": "2026-12-07T08:13:38.166Z"
   },
   {
    "id": "1vacvca",
@@ -3992,8 +4292,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1096,
-   "checkedAt": "2026-12-06T20:32:03.313Z"
+   "latencyMs": 1166,
+   "checkedAt": "2026-12-07T08:13:37.667Z"
   },
   {
    "id": "1iowfak",
@@ -4008,8 +4308,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 269,
-   "checkedAt": "2026-12-06T20:32:02.507Z"
+   "latencyMs": 423,
+   "checkedAt": "2026-12-07T08:13:36.992Z"
   },
   {
    "id": "1jqvn8c",
@@ -4024,8 +4324,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 263,
-   "checkedAt": "2026-12-06T20:32:02.618Z"
+   "latencyMs": 258,
+   "checkedAt": "2026-12-07T08:13:36.934Z"
   },
   {
    "id": "1e7c8n8",
@@ -4040,8 +4340,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 943,
-   "checkedAt": "2026-12-06T20:32:03.450Z"
+   "latencyMs": 1418,
+   "checkedAt": "2026-12-07T08:13:38.095Z"
   },
   {
    "id": "1kts1i9",
@@ -4057,8 +4357,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 352,
-   "checkedAt": "2026-12-06T20:32:02.912Z"
+   "latencyMs": 595,
+   "checkedAt": "2026-12-07T08:13:37.306Z"
   },
   {
    "id": "aczars",
@@ -4073,8 +4373,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 896,
-   "checkedAt": "2026-12-06T20:32:03.475Z"
+   "latencyMs": 1325,
+   "checkedAt": "2026-12-07T08:13:38.126Z"
   },
   {
    "id": "1bo2y8v",
@@ -4089,8 +4389,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 771,
-   "checkedAt": "2026-12-06T20:32:03.406Z"
+   "latencyMs": 998,
+   "checkedAt": "2026-12-07T08:13:37.909Z"
   },
   {
    "id": "13bwfpi",
@@ -4105,40 +4405,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 854,
-   "checkedAt": "2026-12-06T20:32:03.579Z"
-  },
-  {
-   "id": "swvjnx",
-   "tvgId": "DigiSport3.ro@SD",
-   "name": "Digi Sport 3",
-   "logo": "https://i.imgur.com/T1ci5UK.png",
-   "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk3%2Fusergendxt1v7slq2rnd-got.htm",
-   "country": "RO",
-   "countryName": "Romania",
-   "categories": [
-    "Sports"
-   ],
-   "flags": [],
-   "requiresHeaders": false,
-   "latencyMs": 7427,
-   "checkedAt": "2026-12-06T20:32:10.740Z"
-  },
-  {
-   "id": "906p2t",
-   "tvgId": "DigiSport4.ro@SD",
-   "name": "Digi Sport 4",
-   "logo": "https://i.imgur.com/Knj9I6f.png",
-   "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk4%2Fusergendk9g3ks42t3n-got.htm",
-   "country": "RO",
-   "countryName": "Romania",
-   "categories": [
-    "Sports"
-   ],
-   "flags": [],
-   "requiresHeaders": false,
-   "latencyMs": 7419,
-   "checkedAt": "2026-12-06T20:32:10.799Z"
+   "latencyMs": 1274,
+   "checkedAt": "2026-12-07T08:13:38.208Z"
   },
   {
    "id": "1njkwfr",
@@ -4153,8 +4421,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 300,
-   "checkedAt": "2026-12-06T20:32:03.706Z"
+   "latencyMs": 597,
+   "checkedAt": "2026-12-07T08:13:38.264Z"
   },
   {
    "id": "1ktqyoi",
@@ -4169,8 +4437,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 275,
-   "checkedAt": "2026-12-06T20:32:03.793Z"
+   "latencyMs": 396,
+   "checkedAt": "2026-12-07T08:13:38.454Z"
   },
   {
    "id": "1sv4xsc",
@@ -4185,8 +4453,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 11285,
-   "checkedAt": "2026-12-06T20:32:14.860Z"
+   "latencyMs": 8173,
+   "checkedAt": "2026-12-07T08:13:46.240Z"
   },
   {
    "id": "q8mkf3",
@@ -4201,8 +4469,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 11399,
-   "checkedAt": "2026-12-06T20:32:14.978Z"
+   "latencyMs": 7890,
+   "checkedAt": "2026-12-07T08:13:45.985Z"
   },
   {
    "id": "1u54auh",
@@ -4217,8 +4485,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 11079,
-   "checkedAt": "2026-12-06T20:32:14.756Z"
+   "latencyMs": 7955,
+   "checkedAt": "2026-12-07T08:13:46.081Z"
   },
   {
    "id": "1fyuckw",
@@ -4233,8 +4501,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 519,
-   "checkedAt": "2026-12-06T20:32:04.225Z"
+   "latencyMs": 325,
+   "checkedAt": "2026-12-07T08:13:38.491Z"
   },
   {
    "id": "pxrqnn",
@@ -4249,8 +4517,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1255,
-   "checkedAt": "2026-12-06T20:32:05.480Z"
+   "latencyMs": 1531,
+   "checkedAt": "2026-12-07T08:13:39.745Z"
   },
   {
    "id": "slm3e2",
@@ -4267,8 +4535,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 263,
-   "checkedAt": "2026-12-06T20:32:05.574Z"
+   "latencyMs": 258,
+   "checkedAt": "2026-12-07T08:13:38.749Z"
   },
   {
    "id": "8ppwx0",
@@ -4283,8 +4551,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 472,
-   "checkedAt": "2026-12-06T20:32:05.840Z"
+   "latencyMs": 628,
+   "checkedAt": "2026-12-07T08:13:39.377Z"
   },
   {
    "id": "vzyovz",
@@ -4301,8 +4569,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 304,
-   "checkedAt": "2026-12-06T20:32:05.771Z"
+   "latencyMs": 282,
+   "checkedAt": "2026-12-07T08:13:39.305Z"
   },
   {
    "id": "o8tbff",
@@ -4317,8 +4585,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 299,
-   "checkedAt": "2026-12-06T20:32:05.810Z"
+   "latencyMs": 505,
+   "checkedAt": "2026-12-07T08:13:39.882Z"
   },
   {
    "id": "1g56bee",
@@ -4333,8 +4601,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 468,
-   "checkedAt": "2026-12-06T20:32:06.042Z"
+   "latencyMs": 701,
+   "checkedAt": "2026-12-07T08:13:40.124Z"
   },
   {
    "id": "1bpuz8w",
@@ -4351,8 +4619,8 @@
     "Geo-blocked"
    ],
    "requiresHeaders": false,
-   "latencyMs": 772,
-   "checkedAt": "2026-12-06T20:32:06.543Z"
+   "latencyMs": 736,
+   "checkedAt": "2026-12-07T08:13:40.481Z"
   },
   {
    "id": "1gnw581",
@@ -4367,8 +4635,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 663,
-   "checkedAt": "2026-12-06T20:32:07.538Z"
+   "latencyMs": 710,
+   "checkedAt": "2026-12-07T08:13:41.607Z"
   },
   {
    "id": "4y8a9l",
@@ -4383,8 +4651,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1062,
-   "checkedAt": "2026-12-06T20:32:08.174Z"
+   "latencyMs": 794,
+   "checkedAt": "2026-12-07T08:13:41.711Z"
   },
   {
    "id": "mobb4h",
@@ -4401,8 +4669,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1015,
-   "checkedAt": "2026-12-06T20:32:08.169Z"
+   "latencyMs": 716,
+   "checkedAt": "2026-12-07T08:13:41.763Z"
   },
   {
    "id": "oaghym",
@@ -4417,8 +4685,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 963,
-   "checkedAt": "2026-12-06T20:32:08.501Z"
+   "latencyMs": 837,
+   "checkedAt": "2026-12-07T08:13:42.048Z"
   },
   {
    "id": "bufa3e",
@@ -4433,8 +4701,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1567,
-   "checkedAt": "2026-12-06T20:32:09.596Z"
+   "latencyMs": 2571,
+   "checkedAt": "2026-12-07T08:13:44.195Z"
   },
   {
    "id": "luhk98",
@@ -4449,8 +4717,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 909,
-   "checkedAt": "2026-12-06T20:32:09.078Z"
+   "latencyMs": 1281,
+   "checkedAt": "2026-12-07T08:13:42.992Z"
   },
   {
    "id": "196cfub",
@@ -4465,8 +4733,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 663,
-   "checkedAt": "2026-12-06T20:32:09.164Z"
+   "latencyMs": 609,
+   "checkedAt": "2026-12-07T08:13:42.499Z"
   },
   {
    "id": "15mluqb",
@@ -4481,8 +4749,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 904,
-   "checkedAt": "2026-12-06T20:32:09.983Z"
+   "latencyMs": 1331,
+   "checkedAt": "2026-12-07T08:13:43.830Z"
   },
   {
    "id": "1wtoesj",
@@ -4499,8 +4767,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 458,
-   "checkedAt": "2026-12-06T20:32:09.622Z"
+   "latencyMs": 272,
+   "checkedAt": "2026-12-07T08:13:42.821Z"
   },
   {
    "id": "1v86h1t",
@@ -4517,8 +4785,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 411,
-   "checkedAt": "2026-12-06T20:32:09.675Z"
+   "latencyMs": 269,
+   "checkedAt": "2026-12-07T08:13:43.090Z"
   },
   {
    "id": "15rqisb",
@@ -4535,8 +4803,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 712,
-   "checkedAt": "2026-12-06T20:32:10.077Z"
+   "latencyMs": 268,
+   "checkedAt": "2026-12-07T08:13:43.142Z"
   },
   {
    "id": "eugxj9",
@@ -4553,8 +4821,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 706,
-   "checkedAt": "2026-12-06T20:32:10.131Z"
+   "latencyMs": 714,
+   "checkedAt": "2026-12-07T08:13:43.706Z"
   },
   {
    "id": "n6qwr6",
@@ -4571,8 +4839,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 389,
-   "checkedAt": "2026-12-06T20:32:09.985Z"
+   "latencyMs": 270,
+   "checkedAt": "2026-12-07T08:13:43.360Z"
   },
   {
    "id": "bjmodh",
@@ -4589,8 +4857,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 774,
-   "checkedAt": "2026-12-06T20:32:10.396Z"
+   "latencyMs": 302,
+   "checkedAt": "2026-12-07T08:13:43.440Z"
   },
   {
    "id": "1pjgs4z",
@@ -4605,8 +4873,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 487,
-   "checkedAt": "2026-12-06T20:32:10.472Z"
+   "latencyMs": 489,
+   "checkedAt": "2026-12-07T08:13:43.849Z"
   },
   {
    "id": "1rropkh",
@@ -4621,8 +4889,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1828,
-   "checkedAt": "2026-12-06T20:32:11.959Z"
+   "latencyMs": 248,
+   "checkedAt": "2026-12-07T08:13:44.078Z"
   },
   {
    "id": "jo8468",
@@ -4637,8 +4905,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 1522,
-   "checkedAt": "2026-12-06T20:32:11.749Z"
+   "latencyMs": 1676,
+   "checkedAt": "2026-12-07T08:13:45.525Z"
   },
   {
    "id": "f4ip9j",
@@ -4655,8 +4923,8 @@
     "Geo-blocked"
    ],
    "requiresHeaders": false,
-   "latencyMs": 6197,
-   "checkedAt": "2026-12-06T20:32:24.997Z"
+   "latencyMs": 1628,
+   "checkedAt": "2026-12-07T08:13:45.706Z"
   },
   {
    "id": "1452l",
@@ -4671,8 +4939,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 942,
-   "checkedAt": "2026-12-06T20:32:11.364Z"
+   "latencyMs": 1293,
+   "checkedAt": "2026-12-07T08:13:45.488Z"
   },
   {
    "id": "1m9c8c6",
@@ -4689,8 +4957,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 842,
-   "checkedAt": "2026-12-06T20:32:11.314Z"
+   "latencyMs": 855,
+   "checkedAt": "2026-12-07T08:13:45.067Z"
   },
   {
    "id": "1rtarz1",
@@ -4705,8 +4973,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 674,
-   "checkedAt": "2026-12-06T20:32:11.303Z"
+   "latencyMs": 771,
+   "checkedAt": "2026-12-07T08:13:45.001Z"
   },
   {
    "id": "bmtmc2",
@@ -4721,8 +4989,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 464,
-   "checkedAt": "2026-12-06T20:32:11.120Z"
+   "latencyMs": 895,
+   "checkedAt": "2026-12-07T08:13:45.133Z"
   },
   {
    "id": "z3g81c",
@@ -4737,8 +5005,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 557,
-   "checkedAt": "2026-12-06T20:32:11.297Z"
+   "latencyMs": 1072,
+   "checkedAt": "2026-12-07T08:13:45.345Z"
   },
   {
    "id": "104vqof",
@@ -4755,8 +5023,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 1334,
-   "checkedAt": "2026-12-06T20:32:12.133Z"
+   "latencyMs": 1163,
+   "checkedAt": "2026-12-07T08:13:45.503Z"
   },
   {
    "id": "716wq5",
@@ -4771,8 +5039,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 706,
-   "checkedAt": "2026-12-06T20:32:11.686Z"
+   "latencyMs": 1134,
+   "checkedAt": "2026-12-07T08:13:45.486Z"
   },
   {
    "id": "1qinopx",
@@ -4789,8 +5057,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 846,
-   "checkedAt": "2026-12-06T20:32:11.966Z"
+   "latencyMs": 1613,
+   "checkedAt": "2026-12-07T08:13:45.974Z"
   },
   {
    "id": "12uycha",
@@ -4805,8 +5073,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 388,
-   "checkedAt": "2026-12-06T20:32:11.685Z"
+   "latencyMs": 323,
+   "checkedAt": "2026-12-07T08:13:44.850Z"
   },
   {
    "id": "142bk1c",
@@ -4821,8 +5089,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 946,
-   "checkedAt": "2026-12-06T20:32:12.249Z"
+   "latencyMs": 766,
+   "checkedAt": "2026-12-07T08:13:45.616Z"
   },
   {
    "id": "n8hjdy",
@@ -4837,8 +5105,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 946,
-   "checkedAt": "2026-12-06T20:32:12.260Z"
+   "latencyMs": 270,
+   "checkedAt": "2026-12-07T08:13:45.160Z"
   },
   {
    "id": "1dne8gw",
@@ -4853,8 +5121,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 944,
-   "checkedAt": "2026-12-06T20:32:12.308Z"
+   "latencyMs": 646,
+   "checkedAt": "2026-12-07T08:13:45.647Z"
   },
   {
    "id": "h7qw34",
@@ -4869,8 +5137,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 945,
-   "checkedAt": "2026-12-06T20:32:12.512Z"
+   "latencyMs": 758,
+   "checkedAt": "2026-12-07T08:13:45.825Z"
   },
   {
    "id": "1kfxe12",
@@ -4885,8 +5153,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 945,
-   "checkedAt": "2026-12-06T20:32:12.630Z"
+   "latencyMs": 681,
+   "checkedAt": "2026-12-07T08:13:45.814Z"
   },
   {
    "id": "ypha0a",
@@ -4901,8 +5169,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 727,
-   "checkedAt": "2026-12-06T20:32:12.413Z"
+   "latencyMs": 1337,
+   "checkedAt": "2026-12-07T08:13:46.497Z"
   },
   {
    "id": "1sd9mlb",
@@ -4917,8 +5185,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 709,
-   "checkedAt": "2026-12-06T20:32:12.440Z"
+   "latencyMs": 1146,
+   "checkedAt": "2026-12-07T08:13:46.491Z"
   },
   {
    "id": "12bqdlw",
@@ -4933,8 +5201,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 908,
-   "checkedAt": "2026-12-06T20:32:12.657Z"
+   "latencyMs": 1223,
+   "checkedAt": "2026-12-07T08:13:46.602Z"
   },
   {
    "id": "18yvr21",
@@ -4951,8 +5219,8 @@
     "Not 24/7"
    ],
    "requiresHeaders": false,
-   "latencyMs": 765,
-   "checkedAt": "2026-12-06T20:32:12.724Z"
+   "latencyMs": 870,
+   "checkedAt": "2026-12-07T08:13:46.356Z"
   },
   {
    "id": "wa7tru",
@@ -4967,8 +5235,8 @@
    ],
    "flags": [],
    "requiresHeaders": false,
-   "latencyMs": 873,
-   "checkedAt": "2026-12-06T20:32:13.006Z"
+   "latencyMs": 1169,
+   "checkedAt": "2026-12-07T08:13:46.673Z"
   }
  ]
 }
